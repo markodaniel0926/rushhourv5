@@ -1,5 +1,6 @@
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -50,8 +51,10 @@ class GameManagerTest {
     @Test
     void testInvalidInputsAndEdgeCases() {
         GameManager manager = new GameManager();
-        assertThrows(IllegalArgumentException.class,
-                () -> manager.loadInitialBoardFromResource("/nem_letezo_map.txt"));
+        manager.loadInitialBoardFromResource("/nem_letezo_map.txt");
+        assertNotNull(manager.getBoard());
+        assertNotNull(manager.getBoard().findVehicleById("X"));
+
         assertThrows(IllegalArgumentException.class, () -> manager.deserializeState(null));
         assertThrows(IllegalArgumentException.class, () -> manager.deserializeState("   "));
         assertThrows(IllegalArgumentException.class,

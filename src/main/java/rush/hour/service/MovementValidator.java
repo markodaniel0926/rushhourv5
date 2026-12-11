@@ -38,7 +38,7 @@ public class MovementValidator {
         int endCol = newCol + (vehicle.getOrientation() == Orientation.HORIZONTAL
                 ? vehicle.getLength() - 1 : 0);
 
-        if (newRow < 0 || newCol < 0 || endRow >= Board.SIZE || endCol >= Board.SIZE) {
+        if (newRow < 0 || newCol < 0 || endRow >= board.getRows() || endCol >= board.getCols()) {
             return false;
         }
 

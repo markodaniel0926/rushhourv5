@@ -73,8 +73,11 @@ class CommandTest {
         moveCommand.process("move " + id + " down 1");
         moveCommand.process("move Z right 1");
         moveCommand.process("move " + id + " right 99");
-        assertNotNull(manager.getBoard());
-        assertTrue(firstVehicle.getCol() != initialCol || firstVehicle.getRow() != initialRow
+
+        Vehicle currentVehicle = manager.getBoard().findVehicleById(id);
+        assertNotNull(currentVehicle);
+        assertTrue(currentVehicle.getCol() != initialCol
+                || currentVehicle.getRow() != initialRow
                 || manager.getMoveCount() == 0);
         assertFalse(won.get());
     }

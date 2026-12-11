@@ -1,0 +1,9 @@
+# Rush Hour AI palya (A -> jobb szel 2. sor, B -> bal szel 4. sor)
+A;HORIZONTAL;2;1;2
+B;HORIZONTAL;4;2;2
+C;VERTICAL;0;3;2
+D;VERTICAL;3;0;2
+E;VERTICAL;1;5;2
+F;VERTICAL;0;4;2
+G;HORIZONTAL;5;2;2
+H;VERTICAL;0;2;2

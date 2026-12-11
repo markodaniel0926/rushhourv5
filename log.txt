@@ -1,9 +1,0 @@
-[2026-12-01 20:46:24] 1 jatekos mod inditva | Jatekos: dani
-[2026-12-01 20:46:24] Palya betoltve: /map.txt (jarmuvek: 8)
-[2026-12-01 20:46:42] Lepes | Mod: 1P | Jatekos: dani | Jarmu: F | Delta: -1 | Ossz lepes: 1
-[2026-12-01 20:46:44] Mentes sikeres | Fajl: save_1p_dani.txt
-[2026-12-01 20:47:21] 2 jatekos mod inditva | P1: asd | P2: dsa
-[2026-12-01 20:47:21] Palya betoltve: /map.txt (jarmuvek: 8)
-[2026-12-01 20:47:44] Ervenytelen lepes | Jatekos: asd | Jarmu: G | Lepes: 2
-[2026-12-01 20:47:52] Lepes | Mod: 2P | Jatekos: asd | Jarmu: G | Delta: -2 | Ossz lepes: 1
-[2026-12-01 20:47:57] Mentes sikeres | Fajl: save_2p_asd_dsa.txt

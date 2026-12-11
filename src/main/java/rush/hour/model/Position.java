@@ -5,7 +5,7 @@ import java.util.Objects;
 /**
  * Racsbeli koordinata (sor es oszlop).
  */
-public class Position {
+public final class Position {
     private final int row;
     private final int col;
 
@@ -33,15 +33,19 @@ public class Position {
         if (this == o) {
             return true;
         }
-        if (!(o instanceof Position)) {
+        if (!(o instanceof Position other)) {
             return false;
         }
-        Position position = (Position) o;
-        return row == position.row && col == position.col;
+        return row == other.row && col == other.col;
     }
 
     @Override
     public int hashCode() {
         return Objects.hash(row, col);
+    }
+
+    @Override
+    public String toString() {
+        return "Position{row=" + row + ", col=" + col + "}";
     }
 }
